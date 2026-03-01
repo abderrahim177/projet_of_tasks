@@ -11,6 +11,12 @@ body{
 main{
     display: flex;
 }
+.Done.done{
+    background-color: green;
+}
+.Done .check{
+    font-size: 20px;
+}
 nav{
     display: none;
     width: 80%;
@@ -134,7 +140,7 @@ button i{
 #baliz{
     display: grid;
     grid-template-columns: 1fr 1fr;
-    height: 82vh;
+    height: 83vh;
     overflow-y: scroll;
     overflow-x: hidden;
 }
@@ -149,7 +155,7 @@ button i{
 #baliz::-webkit-scrollbar{
     display: none;
 }
-#Update,#Done{
+#Update,.Done{
     width: 100%;
     background-color: rgb(47, 47, 81);
     border-radius: 10px;
@@ -197,18 +203,21 @@ button i{
     width: 500px;
     display: flex;
     flex-direction: column;
-    gap: 60px;
+    gap: 80px;
     transform: translateY(-40px);
     transition: 0.4s ease;
 }
 .modal button{
     width: 60%;
     margin: auto;
+    background-color: rgb(250, 135, 5);
+    cursor: pointer;
 }
-.modal  input{
+.modal input{
+    margin-top: -40px;
     width: 100%;
-    background-color: rgb(222, 223, 224);
-    border-bottom: solid 5px;
+    background-color: rgb(233, 234, 236);
+    border-bottom: solid 5px rgb(250, 135, 5);
 }
 .overlay.active .modal{
     transform: translateY(0);
@@ -269,3 +278,29 @@ button i{
     transition: 0.5s;
     cursor: pointer;
 }
+.hide{
+    display: none;
+}
+#xmark{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -20px;
+    margin-right:-22px;
+    cursor: pointer;
+}
+#xmark i{
+    font-size: 20px;
+    font-weight: 900;
+    color: rgb(107, 106, 106);
+}
+#xmark i:hover{
+    transform: translateY(-1px);
+    transition: 0.5s;
+}
+
+
+
+
+
+
+
